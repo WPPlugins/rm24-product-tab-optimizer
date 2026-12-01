@@ -1,0 +1,253 @@
+/* RM24 Hub – shared admin design for all RM24 plugins */
+.rm24-wrap {
+	--rm24-accent: #0090bb;
+	--rm24-accent-dark: #00779b;
+	--rm24-ink: #0f2733;
+	--rm24-muted: #64748b;
+	--rm24-line: #e2e8f0;
+	--rm24-soft: #f8fafc;
+	--rm24-ok: #15803d;
+	--rm24-pro-bg: #fef3c7;
+	--rm24-pro-ink: #92400e;
+	max-width: 1100px;
+	margin: 20px 20px 0 0;
+	color: var(--rm24-ink);
+}
+
+.rm24-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 16px;
+	background: #fff;
+	border: 1px solid var(--rm24-line);
+	border-top: 3px solid var(--rm24-accent);
+	border-radius: 8px;
+	padding: 22px 28px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 3px rgba(15, 39, 51, .04);
+}
+
+.rm24-wrap .rm24-title {
+	margin: 0 0 4px;
+	padding: 0;
+	font-size: 22px;
+	font-weight: 800;
+	line-height: 1.3;
+	color: var(--rm24-ink);
+}
+
+.rm24-subtitle {
+	margin: 0;
+	color: var(--rm24-muted);
+	font-size: 13.5px;
+}
+
+.rm24-head-link {
+	white-space: nowrap;
+	font-weight: 600;
+	text-decoration: none;
+	color: var(--rm24-accent);
+}
+
+.rm24-badge {
+	display: inline-block;
+	background: #e6f6f9;
+	color: var(--rm24-accent-dark);
+	border: 1px solid #bce6ef;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: .3px;
+	padding: 2px 8px;
+	border-radius: 12px;
+	margin-bottom: 8px;
+	vertical-align: middle;
+}
+
+.rm24-badge-pro {
+	background: var(--rm24-pro-bg);
+	color: var(--rm24-pro-ink);
+	border-color: #fde68a;
+	margin: 0 0 0 6px;
+}
+
+.rm24-card {
+	background: #fff;
+	border: 1px solid var(--rm24-line);
+	border-top: 3px solid var(--rm24-accent);
+	border-radius: 8px;
+	padding: 22px 26px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 3px rgba(15, 39, 51, .04);
+}
+
+.rm24-card h2,
+.rm24-card h3 {
+	margin: 0 0 6px;
+	color: var(--rm24-ink);
+	font-weight: 800;
+}
+
+.rm24-card h2 { font-size: 17px; }
+.rm24-card h3 { font-size: 15px; }
+
+.rm24-card .form-table th {
+	width: 230px;
+	color: var(--rm24-ink);
+	font-weight: 600;
+}
+
+.rm24-muted { color: var(--rm24-muted); }
+
+.rm24-section {
+	margin: 28px 0 12px;
+	font-size: 16px;
+	font-weight: 700;
+	color: var(--rm24-ink);
+}
+
+/* Dashboard grid */
+.rm24-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 18px;
+}
+
+.rm24-grid .rm24-card {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	padding: 20px 22px;
+}
+
+.rm24-grid .rm24-card p {
+	color: #475569;
+	font-size: 13px;
+	line-height: 1.5;
+	margin: 6px 0 14px;
+	flex-grow: 1;
+}
+
+.rm24-card.is-active { border-top-color: #10b981; }
+.rm24-card.is-promo { border-top-color: var(--rm24-ink); }
+
+.rm24-card-img {
+	width: 100%;
+	height: 120px;
+	object-fit: cover;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+.rm24-card-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+.rm24-card-foot {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+	padding-top: 12px;
+	border-top: 1px solid #f1f5f9;
+}
+
+.rm24-card-actions {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+}
+
+.rm24-discover {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.rm24-discover p { margin: 0; }
+
+/* Buttons */
+.rm24-wrap .button.rm24-btn { font-weight: 600; border-radius: 6px; }
+.rm24-wrap .button-primary.rm24-btn,
+.rm24-wrap .button-primary {
+	background: var(--rm24-accent);
+	border-color: var(--rm24-accent-dark);
+}
+.rm24-wrap .button-primary:hover,
+.rm24-wrap .button-primary:focus {
+	background: var(--rm24-accent-dark);
+	border-color: var(--rm24-accent-dark);
+}
+.rm24-wrap .button.rm24-btn-pro {
+	white-space: nowrap;
+	color: var(--rm24-pro-ink);
+	border-color: #f59e0b;
+	font-weight: 700;
+	border-radius: 6px;
+}
+
+/* PRO upsell & locked settings */
+.rm24-pro-notice {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	background: #fffbeb;
+	border: 1px solid #fde68a;
+	border-radius: 6px;
+	padding: 12px 16px;
+	margin: 6px 0 14px;
+}
+
+.rm24-pro-notice .rm24-badge-pro { margin: 0 8px 0 0; }
+
+.rm24-pro-locked {
+	opacity: .55;
+	filter: grayscale(70%);
+	pointer-events: none;
+	user-select: none;
+}
+
+/* License box (PRO add-ons) */
+.rm24-license {
+	border-top-color: #f59e0b;
+}
+
+.rm24-license.is-valid { border-top-color: #16a34a; }
+
+.rm24-license-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	margin-top: 12px;
+}
+
+.rm24-license-row input[type="text"] {
+	width: 320px;
+	max-width: 100%;
+	height: 36px;
+}
+
+.rm24-status {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: 700;
+	margin-left: 6px;
+}
+
+.rm24-status-ok { background: #dcfce7; color: var(--rm24-ok); }
+.rm24-status-off { background: #fee2e2; color: #b91c1c; }
+
+@media (max-width: 782px) {
+	.rm24-wrap { margin-right: 10px; }
+	.rm24-head, .rm24-discover, .rm24-pro-notice { flex-direction: column; align-items: flex-start; }
+}
