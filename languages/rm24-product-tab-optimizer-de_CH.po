@@ -1,0 +1,163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rm24-product-tab-optimizer\n"
+"Report-Msgid-Bugs-To: https://rm24.ch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_CH\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: rm24-product-tab-optimizer\n"
+
+msgid "Activate"
+msgstr "Aktivieren"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Add custom tab"
+msgstr "Eigenen Reiter hinzufügen"
+
+msgid "Additional information"
+msgstr "Zusätzliche Informationen"
+
+msgid "All RM24 plugins"
+msgstr "Alle RM24-Plugins"
+
+msgid "All available RM24 plugins are already installed."
+msgstr "Alle verfügbaren RM24-Plugins sind bereits installiert."
+
+msgid "All installed RM24 plugins at a glance."
+msgstr "Alle installierten RM24-Plugins auf einen Blick."
+
+msgid "Apply the design below (otherwise the theme design is used)"
+msgstr "Folgendes Design verwenden (sonst gilt das Design des Themes)"
+
+msgid "Clear tab names and a meaningful heading with the product title on every product page."
+msgstr "Klare Reiternamen und eine aussagekräftige Überschrift mit dem Produkttitel auf jeder Produktseite."
+
+msgid "Custom heading"
+msgstr "Eigene Überschrift"
+
+msgid "Custom text"
+msgstr "Eigener Text"
+
+msgid "Default: 18"
+msgstr "Standard: 18"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Description tab"
+msgstr "Reiter «Beschreibung»"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Font size (px)"
+msgstr "Schriftgrösse (px)"
+
+msgid "Get PRO"
+msgstr "PRO holen"
+
+msgid "Heading design"
+msgstr "Design der Überschrift"
+
+msgid "Heading in the tab"
+msgstr "Überschrift im Reiter"
+
+msgid "Hide"
+msgstr "Ausblenden"
+
+msgid "Installed, not active"
+msgstr "Installiert, nicht aktiv"
+
+msgid "Leave empty to use \"Product description\" in the language of the shop."
+msgstr "Leer lassen, um «Produktbeschreibung» in der Sprache des Shops zu verwenden."
+
+msgid "Load the list of further RM24 plugins from rm24.ch. Only the list is requested; no data about your site is sent."
+msgstr "Liste weiterer RM24-Plugins von rm24.ch laden. Es wird nur die Liste abgerufen; Daten über Ihre Website werden nicht übermittelt."
+
+msgid "More RM24 plugins"
+msgstr "Weitere RM24-Plugins"
+
+msgid "New title"
+msgstr "Neuer Titel"
+
+msgid "No active RM24 plugins."
+msgstr "Keine aktiven RM24-Plugins."
+
+msgid "No heading"
+msgstr "Keine Überschrift"
+
+msgid "Optimizes the WooCommerce product tabs: renames the description tab, replaces the static \"Description\" heading with the product title and styles the heading to match your shop."
+msgstr "Optimiert die WooCommerce-Produktreiter: benennt den Beschreibungsreiter um, ersetzt die starre Überschrift «Beschreibung» durch den Produkttitel und passt deren Design an Ihren Shop an."
+
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Product Tabs"
+msgstr "Produkt-Reiter"
+
+msgid "Product description"
+msgstr "Produktbeschreibung"
+
+msgid "Product title (recommended)"
+msgstr "Produkttitel (empfohlen)"
+
+msgid "Professional microfibre cloth 40 x 40 cm"
+msgstr "Profi-Mikrofasertuch 40 x 40 cm"
+
+msgid "RM24 Overview"
+msgstr "RM24 Übersicht"
+
+msgid "RM24 Product Tab Optimizer"
+msgstr "RM24 Product Tab Optimizer"
+
+msgid "RM24 Product Tab Optimizer PRO lets you rename, hide and reorder all tabs and adds your own tabs – for all products or only for selected categories, e.g. delivery, safety data sheets or application tips."
+msgstr "Mit RM24 Product Tab Optimizer PRO benennen Sie alle Reiter um, blenden sie aus oder ändern die Reihenfolge – und ergänzen eigene Reiter für alle Produkte oder nur für ausgewählte Kategorien, z. B. Lieferung, Sicherheitsdatenblätter oder Anwendungstipps."
+
+msgid "Reviews"
+msgstr "Bewertungen"
+
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Show more RM24 plugins"
+msgstr "Weitere RM24-Plugins anzeigen"
+
+msgid "Tab"
+msgstr "Reiter"
+
+msgid "Tab manager and custom tabs"
+msgstr "Reiter-Verwaltung und eigene Reiter"
+
+msgid "Tab title"
+msgstr "Reitertitel"
+
+msgid "Text color"
+msgstr "Textfarbe"
+
+msgid "The product title as heading avoids the same \"Description\" heading on every page and helps search engines."
+msgstr "Der Produkttitel als Überschrift verhindert, dass auf jeder Seite dieselbe Überschrift «Beschreibung» steht, und hilft Suchmaschinen."
+
+msgid "Underline color"
+msgstr "Farbe der Unterstreichung"
+
+msgid "Use {title} for the product title, e.g. \"About {title}\"."
+msgstr "{title} wird durch den Produkttitel ersetzt, z. B. «Über {title}»."
+
+msgid "WooCommerce default (\"Description\")"
+msgstr "WooCommerce-Standard («Beschreibung»)"

@@ -1,0 +1,163 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rm24-product-tab-optimizer\n"
+"Report-Msgid-Bugs-To: https://rm24.ch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: rm24-product-tab-optimizer\n"
+
+msgid "Activate"
+msgstr "Activer"
+
+msgid "Active"
+msgstr "Active"
+
+msgid "Add custom tab"
+msgstr "Ajouter un onglet personnalisé"
+
+msgid "Additional information"
+msgstr "Informations complémentaires"
+
+msgid "All RM24 plugins"
+msgstr "Tous les plugins RM24"
+
+msgid "All available RM24 plugins are already installed."
+msgstr "Tous les plugins RM24 disponibles sont déjà installés."
+
+msgid "All installed RM24 plugins at a glance."
+msgstr "Tous les plugins RM24 installés en un coup d’œil."
+
+msgid "Apply the design below (otherwise the theme design is used)"
+msgstr "Appliquer le design ci-dessous (sinon celui du thème est utilisé)"
+
+msgid "Clear tab names and a meaningful heading with the product title on every product page."
+msgstr "Des noms d’onglets clairs et un titre pertinent avec le nom du produit sur chaque page produit."
+
+msgid "Custom heading"
+msgstr "Titre personnalisé"
+
+msgid "Custom text"
+msgstr "Texte personnalisé"
+
+msgid "Default: 18"
+msgstr "Par défaut : 18"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Description tab"
+msgstr "Onglet « Description »"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Font size (px)"
+msgstr "Taille de police (px)"
+
+msgid "Get PRO"
+msgstr "Obtenir PRO"
+
+msgid "Heading design"
+msgstr "Design du titre"
+
+msgid "Heading in the tab"
+msgstr "Titre dans l’onglet"
+
+msgid "Hide"
+msgstr "Masquer"
+
+msgid "Installed, not active"
+msgstr "Installés, non activés"
+
+msgid "Leave empty to use \"Product description\" in the language of the shop."
+msgstr "Laisser vide pour utiliser « Description du produit » dans la langue de la boutique."
+
+msgid "Load the list of further RM24 plugins from rm24.ch. Only the list is requested; no data about your site is sent."
+msgstr "Charger la liste des autres plugins RM24 depuis rm24.ch. Seule la liste est demandée ; aucune donnée sur votre site n’est transmise."
+
+msgid "More RM24 plugins"
+msgstr "Autres plugins RM24"
+
+msgid "New title"
+msgstr "Nouveau titre"
+
+msgid "No active RM24 plugins."
+msgstr "Aucun plugin RM24 activé."
+
+msgid "No heading"
+msgstr "Aucun titre"
+
+msgid "Optimizes the WooCommerce product tabs: renames the description tab, replaces the static \"Description\" heading with the product title and styles the heading to match your shop."
+msgstr "Optimise les onglets produit WooCommerce : renomme l’onglet de description, remplace le titre statique « Description » par le nom du produit et adapte son design à votre boutique."
+
+msgid "Order"
+msgstr "Ordre"
+
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Product Tabs"
+msgstr "Onglets produit"
+
+msgid "Product description"
+msgstr "Description du produit"
+
+msgid "Product title (recommended)"
+msgstr "Nom du produit (recommandé)"
+
+msgid "Professional microfibre cloth 40 x 40 cm"
+msgstr "Chiffon microfibre professionnel 40 x 40 cm"
+
+msgid "RM24 Overview"
+msgstr "Vue d’ensemble RM24"
+
+msgid "RM24 Product Tab Optimizer"
+msgstr "RM24 Product Tab Optimizer"
+
+msgid "RM24 Product Tab Optimizer PRO lets you rename, hide and reorder all tabs and adds your own tabs – for all products or only for selected categories, e.g. delivery, safety data sheets or application tips."
+msgstr "RM24 Product Tab Optimizer PRO permet de renommer, masquer et réordonner tous les onglets et d’ajouter vos propres onglets – pour tous les produits ou seulement certaines catégories, p. ex. livraison, fiches de données de sécurité ou conseils d’utilisation."
+
+msgid "Reviews"
+msgstr "Avis"
+
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Show more RM24 plugins"
+msgstr "Afficher d’autres plugins RM24"
+
+msgid "Tab"
+msgstr "Onglet"
+
+msgid "Tab manager and custom tabs"
+msgstr "Gestion des onglets et onglets personnalisés"
+
+msgid "Tab title"
+msgstr "Titre de l’onglet"
+
+msgid "Text color"
+msgstr "Couleur du texte"
+
+msgid "The product title as heading avoids the same \"Description\" heading on every page and helps search engines."
+msgstr "Le nom du produit comme titre évite le même titre « Description » sur chaque page et aide les moteurs de recherche."
+
+msgid "Underline color"
+msgstr "Couleur du soulignement"
+
+msgid "Use {title} for the product title, e.g. \"About {title}\"."
+msgstr "{title} est remplacé par le nom du produit, p. ex. « À propos de {title} »."
+
+msgid "WooCommerce default (\"Description\")"
+msgstr "Par défaut de WooCommerce (« Description »)"

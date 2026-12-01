@@ -4,7 +4,7 @@ Tags: woocommerce, product tabs, product description, headings, seo
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.2
+Stable tag: 1.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -55,6 +55,9 @@ The RM24 overview page (RM24 → Overview) can show a list of further RM24 plugi
 The service is provided by RM24 | Roger Roth: [Terms and privacy policy](https://rm24.ch/datenschutzerklaerung/).
 
 == Changelog ==
+
+= 1.2.3 =
+* German (Switzerland and Germany, formal and informal), French and Italian translations are bundled again, so the plugin is translated right away.
 
 = 1.2.2 =
 * Translations are now provided through translate.wordpress.org; bundled language files removed.

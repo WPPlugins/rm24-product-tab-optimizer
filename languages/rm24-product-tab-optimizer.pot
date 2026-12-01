@@ -1,0 +1,163 @@
+# Copyright (C) RM24 | Roger Roth (rm24.ch)
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: rm24-product-tab-optimizer\n"
+"Report-Msgid-Bugs-To: https://rm24.ch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: rm24-product-tab-optimizer\n"
+
+msgid "Activate"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Add custom tab"
+msgstr ""
+
+msgid "Additional information"
+msgstr ""
+
+msgid "All RM24 plugins"
+msgstr ""
+
+msgid "All available RM24 plugins are already installed."
+msgstr ""
+
+msgid "All installed RM24 plugins at a glance."
+msgstr ""
+
+msgid "Apply the design below (otherwise the theme design is used)"
+msgstr ""
+
+msgid "Clear tab names and a meaningful heading with the product title on every product page."
+msgstr ""
+
+msgid "Custom heading"
+msgstr ""
+
+msgid "Custom text"
+msgstr ""
+
+msgid "Default: 18"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Description tab"
+msgstr ""
+
+msgid "Design"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Font size (px)"
+msgstr ""
+
+msgid "Get PRO"
+msgstr ""
+
+msgid "Heading design"
+msgstr ""
+
+msgid "Heading in the tab"
+msgstr ""
+
+msgid "Hide"
+msgstr ""
+
+msgid "Installed, not active"
+msgstr ""
+
+msgid "Leave empty to use \"Product description\" in the language of the shop."
+msgstr ""
+
+msgid "Load the list of further RM24 plugins from rm24.ch. Only the list is requested; no data about your site is sent."
+msgstr ""
+
+msgid "More RM24 plugins"
+msgstr ""
+
+msgid "New title"
+msgstr ""
+
+msgid "No active RM24 plugins."
+msgstr ""
+
+msgid "No heading"
+msgstr ""
+
+msgid "Optimizes the WooCommerce product tabs: renames the description tab, replaces the static \"Description\" heading with the product title and styles the heading to match your shop."
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Product Tabs"
+msgstr ""
+
+msgid "Product description"
+msgstr ""
+
+msgid "Product title (recommended)"
+msgstr ""
+
+msgid "Professional microfibre cloth 40 x 40 cm"
+msgstr ""
+
+msgid "RM24 Overview"
+msgstr ""
+
+msgid "RM24 Product Tab Optimizer"
+msgstr ""
+
+msgid "RM24 Product Tab Optimizer PRO lets you rename, hide and reorder all tabs and adds your own tabs – for all products or only for selected categories, e.g. delivery, safety data sheets or application tips."
+msgstr ""
+
+msgid "Reviews"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show more RM24 plugins"
+msgstr ""
+
+msgid "Tab"
+msgstr ""
+
+msgid "Tab manager and custom tabs"
+msgstr ""
+
+msgid "Tab title"
+msgstr ""
+
+msgid "Text color"
+msgstr ""
+
+msgid "The product title as heading avoids the same \"Description\" heading on every page and helps search engines."
+msgstr ""
+
+msgid "Underline color"
+msgstr ""
+
+msgid "Use {title} for the product title, e.g. \"About {title}\"."
+msgstr ""
+
+msgid "WooCommerce default (\"Description\")"
+msgstr ""
